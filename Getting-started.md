@@ -44,5 +44,20 @@ Now that we are using our endpoint, we can make a request with it:
 quartz send
 ```
 
+Once the request is done, you should receive the status code and the response body in your standard output:
+
+```
+Status: 200 OK
+{
+  "args": {},
+  "headers": {
+    "Accept": "application/json",
+    "Host": "httpbin.org",
+    "X-Amzn-Trace-Id": "Root=1-647d5fba-4e31a71660e5139538622a1e"
+  },
+  "origin": "187.56.16.156",
+  "url": "http://httpbin.org/get"
+}
+```
 
 
