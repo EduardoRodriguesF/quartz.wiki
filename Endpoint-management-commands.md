@@ -60,7 +60,7 @@ Now you should be inside the file, and all you need to do is modify and close it
 quartz edit --editor emacs
 ```
 
-### Body
+## Body
 
 Sometimes we'll have our body ready-to-go in another file. For that case, the body command comes with an stdin flag to expect this kind of situation.
 
